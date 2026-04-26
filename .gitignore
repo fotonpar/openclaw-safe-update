@@ -1,0 +1,14 @@
+artifacts/
+*.env
+*.env.*
+.env
+*.pem
+*.key
+*.p12
+auth-profiles.json
+*.plist.bak.*
+*.bak
+*.bak-*
+__pycache__/
+*.pyc
+.DS_Store
